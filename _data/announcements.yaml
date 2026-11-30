@@ -1,14 +1,14 @@
 ---
 current:
-  - date: 03.03.2027, 9-12 Uhr
-    place: "audiMAX, Universität Heidelberg, Im Neuenheimer Feld 289, 69120 Heidelberg"
-    further_info: "tbd"
+  - date: 04.12.2026
+    place: "via Zoom"
+    further_info: ""
     name:
-      de: "17. RDMO-Community-Treffen"
-      en: "17th RDMO Community Meeting"
+      de: "Mini RDMO Ho Ho Winter Hackathon 2026"
+      en: "Mini RDMO Ho Ho Winter Hackathon 2026"
     event:
-      de: "Save the Date: Am 3. März 2027 findet das 17. RDMO-Community-Treffen in Heidelberg statt. Das Treffen bietet die Gelegenheit, sich über die Weiterentwicklung von RDMO auszutauschen und neue Ideen einzubringen. [Weitere Informationen folgen]"
-      en: "Save the Date: On 3 March 2027, the 17th RDMO Community Meeting will take place in Heidelberg. The meeting provides an opportunity to exchange ideas on the further development of RDMO and to contribute new ideas. [More information to follow]"
+      de: "Auch in diesem Jahr wird es wieder einen virtuellen Mini-RDMO-Hackathon geben. Am 4. Dezember von 10 bis 16 Uhr habt ihr wieder die Gelegenheit, gemeinsam an der Weiterentwicklung von RDMO zu arbeiten. [Zur Registrierung](https://tu-darmstadt.zoom-x.de/meeting/register/Z65XwHpDSVqgPKl5ZLP8bg)"
+      en: "There will be another virtual Mini-RDMO hackathon this year. On 4 December, from 10 am to 4 pm, you’ll once again have the opportunity to work together on further developing RDMO. [Registration](https://tu-darmstadt.zoom-x.de/meeting/register/Z65XwHpDSVqgPKl5ZLP8bg)"
   
   - date: 31.01.2027
     place: ""
@@ -19,16 +19,16 @@ current:
     event:
       de: "Gesucht wird ein neues Logo für RDMO. Die Gestaltung soll eigenständig, zeitgemäß und wiedererkennbar sein und zugleich einen Bezug zur bisherigen visuellen Identität von RDMO ermöglichen. Aus der Community und für die Community: Das neue RDMO-Logo wird als Ideenwettbewerb ausgeschrieben.[Mehr Infos](https://www.forschungsdaten.org/index.php/RDMO-Logo_Ideenwettbewerb)"
       en: "We are looking for a new logo for RDMO. The design should be original, contemporary and recognisable, whilst also maintaining a link to RDMO’s existing visual identity. From the community and for the community: the new RDMO logo will be selected through a design competition.[More information](https://www.forschungsdaten.org/index.php/RDMO-Logo_Ideenwettbewerb)"
-      
-  - date: 04.12.2026
-    place: "via Zoom"
-    further_info: ""
+
+  - date: 03.03.2027, 9-12 Uhr
+    place: "audiMAX, Universität Heidelberg, Im Neuenheimer Feld 289, 69120 Heidelberg"
+    further_info: "tbd"
     name:
-      de: "Mini RDMO Ho Ho Winter Hackathon 2026"
-      en: "Mini RDMO Ho Ho Winter Hackathon 2026"
+      de: "17. RDMO-Community-Treffen"
+      en: "17th RDMO Community Meeting"
     event:
-      de: "Auch in diesem Jahr wird es wieder einen virtuellen Mini-RDMO-Hackathon geben. Am 4. Dezember von 10 bis 16 Uhr habt ihr wieder die Gelegenheit, gemeinsam an der Weiterentwicklung von RDMO zu arbeiten. [Zur Registrierung](https://tu-darmstadt.zoom-x.de/meeting/register/Z65XwHpDSVqgPKl5ZLP8bg)"
-      en: "There will be another virtual Mini-RDMO hackathon this year. On 4 December, from 10 am to 4 pm, you’ll once again have the opportunity to work together on further developing RDMO. [Registration](https://tu-darmstadt.zoom-x.de/meeting/register/Z65XwHpDSVqgPKl5ZLP8bg)"
+      de: "Save the Date: Am 3. März 2027 findet das 17. RDMO-Community-Treffen in Heidelberg statt. Das Treffen bietet die Gelegenheit, sich über die Weiterentwicklung von RDMO auszutauschen und neue Ideen einzubringen. [Weitere Informationen folgen]"
+      en: "Save the Date: On 3 March 2027, the 17th RDMO Community Meeting will take place in Heidelberg. The meeting provides an opportunity to exchange ideas on the further development of RDMO and to contribute new ideas. [More information to follow]"   
 
   - date: 21.-23.04.2027
     place: "Universitätsbibliothek RWTH Aachen, IT Center RWTH Aachen "
@@ -39,4 +39,3 @@ current:
     event:
       de: "Vom 21. bis 23. April 2027 findet der 7. RDMO Hackathon in Aachen statt. Eine Anmeldung ist bereits möglich, [zur Registrierung](https://www.ub.rwth-aachen.de/go/id/raut/file/9-23090/?lidx=1)."
       en: "The 7th RDMO Hackathon will take place in Aachen from 21 to 23 April 2027. Registration is now open; [click here to register](https://www.ub.rwth-aachen.de/go/id/raut/file/9-23090/?lidx=1)."
-
